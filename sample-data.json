@@ -1,0 +1,65 @@
+{
+  "description": "Fictional starting situation. Keep these machines, jobs, people, and the blocked-machine situation. You may add reasonable details and organize the data however you like.",
+  "facility": "Foundation",
+  "asOf": "14:00",
+  "machines": [
+    {
+      "id": "A",
+      "name": "Machine A",
+      "status": "Waiting for help",
+      "jobId": "brackets",
+      "operator": "Sam",
+      "note": "Needs a cutting tool from the tool cabinet before the next part can run."
+    },
+    {
+      "id": "B",
+      "name": "Machine B",
+      "status": "Running",
+      "jobId": "housings",
+      "operator": "Alex",
+      "note": "Work is progressing normally."
+    }
+  ],
+  "jobs": [
+    {
+      "id": "brackets",
+      "name": "Mounting brackets",
+      "completed": 6,
+      "quantity": 10,
+      "status": "Waiting for tool",
+      "due": "Today, 16:00"
+    },
+    {
+      "id": "housings",
+      "name": "Sensor housings",
+      "completed": 12,
+      "quantity": 20,
+      "status": "In progress",
+      "due": "Today, 17:00"
+    },
+    {
+      "id": "covers",
+      "name": "Motor covers",
+      "completed": 0,
+      "quantity": 8,
+      "status": "Queued",
+      "due": "Tomorrow, 12:00",
+      "queuedForMachineId": "A",
+      "afterJobId": "brackets"
+    }
+  ],
+  "people": [
+    {
+      "name": "Sam",
+      "activity": "At Machine A"
+    },
+    {
+      "name": "Alex",
+      "activity": "At Machine B"
+    },
+    {
+      "name": "Jordan",
+      "activity": "Available to help"
+    }
+  ]
+}
